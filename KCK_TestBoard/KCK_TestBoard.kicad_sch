@@ -8445,7 +8445,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Dam_libkicad:BP_Schruter_LSH"
+		(property "Footprint" "Button_Switch_THT:SW_SPST_Omron_B3F-315x_Angled"
 			(at 186.69 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -9086,7 +9086,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Dam_libkicad:BP_Schruter_LSH"
+		(property "Footprint" "Button_Switch_THT:SW_SPST_Omron_B3F-315x_Angled"
 			(at 186.69 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -11716,7 +11716,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Dam_libkicad:BP_Schruter_LSH"
+		(property "Footprint" "Button_Switch_THT:SW_SPST_Omron_B3F-315x_Angled"
 			(at 186.69 43.18 0)
 			(hide yes)
 			(show_name no)

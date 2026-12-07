@@ -556,7 +556,7 @@
       "netlist": "",
       "plot": "",
       "specctra_dsn": "",
-      "step": "",
+      "step": "KCK_TestBoard.step",
       "vrml": ""
     },
     "page_layout_descr_file": ""
